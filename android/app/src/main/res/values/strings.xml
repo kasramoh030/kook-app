@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">کوک</string>
+    <string name="title_activity_main">کوک</string>
+    <string name="package_name">app.kook.atelier</string>
+    <string name="custom_url_scheme">app.kook.atelier</string>
+</resources>

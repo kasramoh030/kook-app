@@ -1,0 +1,12 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.vite
+.gradle
+local.properties
+*.apk
+*.aab
+*.log
+.env
